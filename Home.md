@@ -8,8 +8,17 @@
 * If true such a trend is broadly positive for society, not least because cars are an expensive and quickly depreciating asset, and in service sector economies such as the UK vehicle emissions tend to be the main cause of air pollution, a major cause of amenible mortality and morbidity. 
 * Using records from the BHPS from 1991 to 2009, we show that this fairly optimistic conclusion about reduced driving licence uptake being largely elective, a matter of changing societal preferences, is likely to be false. 
 * This is because, although the BHPS shows the same general trend as DVLA driving licence posession, it also allows further disaggregation of these results by socio-economic characteristics. 
-* In particular, we focus on highest educational qualification, a strong indicator both of parental household income for younger adults, and earning potential for older adults. By disaggregating the results by highest qualification and gender, we find strong evidence that the overall pattern in driving licence ownership is less likely to be due to the elective factors of changing preference, urbanisation and ICT use described earlier, and instead seems due to driving, and the process of learning to drive and passing a test, becoming increasingly unafforable for many UK households. 
+* In particular, we focus on highest educational qualification, a strong indicator both of parental household income for younger adults, and earning potential for older adults. By disaggregating the results by highest qualification and gender, we find strong evidence that the overall pattern in driving licence ownership is less likely to be due to the elective factors of changing preference, urbanisation and ICT use described earlier, and instead seems due to driving, and the process of learning to drive and passing a test, becoming increasingly unaffordable for many UK households. 
 * We are concerned about the implications that decreased driving license update, and its selective patterning by educational achievement, has for spatial segregation by household income in the UK, as it suggests that the UK will become increasingly segregation by household income and wealth in coming decades. In particular, we identify complex links between these trends in driving licence uptake, and both home ownership and urban density, suggesting that the decreased affordability of both the option to drive and to own a home means that both cities and suburbs are becoming increasingly homogeneous. 
+
+# Existing Research
+* Literature on car use trends
+** Descriptive stats on main methods of travel to work
+** Changes in average distances and time spent travelling
+* Literature on trends in urbanisation/suburbanisation
+
+
+
 # Methods 
 
 # Results
