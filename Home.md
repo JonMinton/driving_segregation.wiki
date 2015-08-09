@@ -13,8 +13,8 @@
 
 # Existing Research
 * Literature on car use trends
-* * Descriptive stats on main methods of travel to work
-* * Changes in average distances and time spent travelling
+  * Descriptive stats on main methods of travel to work
+  * Changes in average distances and time spent travelling
 * Literature on trends in urbanisation/suburbanisation
 
 
