@@ -1,4 +1,4 @@
-# Suggested manuscript stucture
+# Suggested manuscript structure
 
 
 # Introduction
@@ -16,10 +16,26 @@
   * Descriptive stats on main methods of travel to work
   * Changes in average distances and time spent travelling
 * Literature on trends in urbanisation/suburbanisation
-
+  * Main empirical findings UK and elsewhere
+  * Economic theoretical perspectives
+    * agglomeration and congestion effects
+    * technological shocks - cars
+    * technological shocks - ICTs and millennials
+    * Spatial mismatch hypotheses
+    * household budgeting perspectives
+      * if driving and car ownership is a large percentage of a household's budget then this constraint may lead only one person in the household to drive 
+      * gender inequality implications of this
+  * Built environment perspectives e.g. new urbanist movements and cycle/pedestrian/car friendly trade-offs
 
 
 # Methods 
+## Data
+* Using BHPS from 1991 to 2009
+    * A cross-sectional household panel survey
+    * representative sample of UK households in 1991, decreasingly so since due to non-random attrition
+    * however it is well suited to looking at cohort effects as individuals uniquely identified across waves and tracked; many questions are asked consistently wave on wave.
+    * Also effective at looking at trajectories of different types of household and individual over time, and so understanding these trajectories within each group, as well as the overall and changing composition of these groups over time, means the BHPS data can be reweighted to produce composite estimates for the changing population.
+    * All individuals in all households originally selected are tracked through time where possible, even if they move households. This means the cohorts presented are largely true cohorts, rather than the products of selective entry/withdrawal to the BHPS. (However other people that original panel members join in new households are also included so these are not entirely true cohorts.)
 
 # Results
 
