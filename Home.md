@@ -41,11 +41,12 @@
 * Lexis surface visualisation
   * Shows age period and cohort effects 
   * faceted/tiled by sub-groups
-* Modelling
-  * Exploring household influences
-    * does one partner passing a driving test affect probability of other partner driving?
-    * does having a child affect probability of non-licence holders learning to drive, and non-car owners getting a car?
-  * How does household income change over time for different groups?
+
+## Modelling
+* Exploring household influences
+  * does one partner passing a driving test affect probability of other partner driving?
+  * does having a child affect probability of non-licence holders learning to drive, and non-car owners getting a car?
+* How does household income change over time for different groups?
 
 ## Variables 
 * ...
