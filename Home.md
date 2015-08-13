@@ -37,6 +37,19 @@
     * Also effective at looking at trajectories of different types of household and individual over time, and so understanding these trajectories within each group, as well as the overall and changing composition of these groups over time, means the BHPS data can be reweighted to produce composite estimates for the changing population.
     * All individuals in all households originally selected are tracked through time where possible, even if they move households. This means the cohorts presented are largely true cohorts, rather than the products of selective entry/withdrawal to the BHPS. (However other people that original panel members join in new households are also included so these are not entirely true cohorts.)
 
+## Data vis
+* Lexis surface visualisation
+  * Shows age period and cohort effects 
+  * faceted/tiled by sub-groups
+* Modelling
+  * Exploring household influences
+    * does one partner passing a driving test affect probability of other partner driving?
+    * does having a child affect probability of non-licence holders learning to drive, and non-car owners getting a car?
+  * How does household income change over time for different groups?
+
+## Variables 
+* ...
+
 # Results
 
 # Discussion
