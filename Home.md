@@ -49,7 +49,7 @@
 * How does household income change over time for different groups?
 
 ## Variables 
-* ...
+* Highest educational qualification was derived from the variable ISCED
 
 # Results
 
