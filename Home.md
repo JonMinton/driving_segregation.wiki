@@ -53,5 +53,26 @@
 
 # Results
 
-# Discussion
+## Driving licence holding 
 
+### Level plot of total proportion holding a driving licence by age and year 
+
+![level plot of total proportion holding a driving licence by age and year](https://raw.githubusercontent.com/JonMinton/driving_segregation/master/figures/levelplot_propdrive_overall.png)
+
+
+### Level plot of total proportion holding a driving licence, by gender
+
+![level plot of total proportion holding a driving licence, separated by gender](https://raw.githubusercontent.com/JonMinton/driving_segregation/master/figures/levelplot_propdrive_sex.png)
+
+
+### Level plot of total proportion holding a driving licence, by gender and also by highest educational qualification
+
+![level plot of total proportion holding a driving licence, tiled by gender and highest educational qualification](https://raw.githubusercontent.com/JonMinton/driving_segregation/master/figures/levelplot_propdrive_sex_qual.png)
+
+
+## Tenure
+
+ 
+
+
+# Discussion
